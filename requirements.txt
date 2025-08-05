@@ -1,0 +1,21 @@
+Babel
+ttkthemes
+googletrans
+gTTS
+playsound==1.2.2
+argostranslate
+pyttsx3
+SpeechRecognition
+PyAudio; sys_platform != 'win32'
+
+# OCR
+Pillow
+pytesseract
+opencv-python
+
+# Windows-specific dependencies
+pypiwin32; sys_platform == 'win32'
+pythoncom; sys_platform == 'win32'
+
+# readme.mdと相違しているライブラリがある場合は、
+# translate_app.pyをもとに、requirements.txtとreadme.mdを更新してください。
